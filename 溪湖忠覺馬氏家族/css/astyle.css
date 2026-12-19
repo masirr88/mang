@@ -11,8 +11,8 @@ body{
 
 header {
     top: 18px;     
-    width: 1000px;
-    max-width: 82%;
+    width: 950px;
+    max-width: 84%;
     margin: auto;
     display: flex;
     align-items: center;
