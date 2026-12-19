@@ -10,7 +10,8 @@ body{
 }
 
 header {
-    top: 10px;
+     top: 20px;    
+    left: 9%;    
     width: 1140px;
     max-width: 80%;
     margin: auto;
@@ -18,13 +19,6 @@ header {
     align-items: center;
     position: relative;
     z-index: 100;
-
-}
-
-.logo img{
-    margin-left: 47px;
-    width: 350px;
-    height:80px ;
 }
 
 .slider { 
@@ -33,7 +27,7 @@ header {
     height: 100vh;    
     overflow: hidden; 
     position: relative; 
-    margin-top: -65px;
+    margin-top: -76px;
 }
 
 .slider .list .item{    
