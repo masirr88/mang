@@ -10,7 +10,7 @@ body{
 }
 
 header {
-    top: 4px;
+    top: 10px;
     width: 1140px;
     max-width: 80%;
     margin: auto;
@@ -20,6 +20,13 @@ header {
     z-index: 100;
 
 }
+
+.logo img{
+    margin-left: 47px;
+    width: 350px;
+    height:80px ;
+}
+
 .slider {     
     width: 100vw;
     height: 100vh;    
